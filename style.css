@@ -142,8 +142,8 @@
         
         
         .background{
-            height: 100%;
-            width: 700px;
+            height: 700px;
+            width: 100%;
             display: flex !important;
             align-items: center;
             justify-content:center;
