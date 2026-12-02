@@ -144,12 +144,41 @@
         .background{
             height: 100%;
             width: 100%;
-            display: flex;
+            display: flex !important;
             align-items: center;
             justify-content:center;
             background-color: #fdfcfc;
             opacity: 100%;
+            overflow: hidden;
+
         }
+        
+.circle-pattern {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    left: -80px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 0;
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+.circle-pattern path {
+    fill: none;
+    stroke: #eeeeee;
+    stroke-width: 1.5px;
+    stroke-linejoin: round;
+}
+
+.pro {
+    position: relative;
+    z-index: 1;
+}
+
+        
+
         .pro{
             height: 40%;
             width: 500px;
@@ -157,6 +186,22 @@
             padding: 10px;
             
         }
+        h1 span{
+            position: relative;
+            z-index: 1;
+        }
+        h1 span::after{
+            content:"";
+            position: absolute;
+            width: 200px;
+            height: 15px;
+            background: #FFE492;
+            left: -4%;
+            bottom: 0;
+            z-index: -1;
+            clip-path: polygon(0 35%,100% 0,98% 65%,10% 100%);
+        }
+            
         .box{
             /* border: 2px solid rgb(21, 20, 20); */
             width:500px;
@@ -200,7 +245,22 @@
         .background .pro p{
             color: #000 !important;
         }
-
+            .span2{
+            position: relative;
+            z-index: 1;
+        }
+         .span2::after{
+            content:"";
+            position: absolute;
+            width: 300px;
+            height: 14px;
+            background: #FFE492;
+            left: -4%;
+            bottom: 0;
+            z-index: -1;
+            clip-path: polygon(0 35%,100% 0,98% 65%,10% 100%);
+        }
+            
         .cont3{
             height: 700px;
             width: 100%;
@@ -249,6 +309,51 @@
             height: 54%;
             background-color:  #c5ddfa;
          }
+        .span3{
+            position: relative;
+            z-index: 1;
+        }
+        .span3::after{
+            content:"";
+            position: absolute;
+            width: 160 !important;
+            height: 15px;
+            background: #FFE492;
+            left: -4%;
+            bottom: 0;
+            z-index: -1;
+            clip-path: polygon(0 35%,100% 0,98% 65%,10% 100%);
+        }
+        .span4{
+            position: relative;
+            z-index: 1;
+        }
+        .span4::after{
+            content:"";
+            position: absolute;
+            width: 150px;
+            height: 15px;
+            background:#FFE492;
+            left: -4%;
+            bottom: 0;
+            z-index: -1;
+            clip-path: polygon(0 35%,100% 0,98% 65%,10% 100%);
+        }
+        .span5{
+            position: relative;
+            z-index: 1;
+        }
+        .span5::after{
+            content:"";
+            position: absolute;
+            width: 90px;
+            height: 15px;
+            background: #FFE492;
+            left: -4%;
+            bottom: 0;
+            z-index: -1;
+            clip-path: polygon(0 35%,100% 0,98% 65%,10% 100%);
+        }
 
          .pricing{
             height:800px;
