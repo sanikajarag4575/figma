@@ -155,7 +155,7 @@
         
         .circle-pattern {
             width: 370px;
-            height: 370px;
+            height: 100%;
             left: -120px;
             top: 140%;
             transform: translateY(-50%);
