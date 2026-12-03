@@ -119,14 +119,14 @@
         }
 
         .background {
-            width: 602px;
+            width: 100%;
             height: 448.52px;
             opacity: 20%;
             mix-blend-mode: multiply;
             color: #CCCCCC;
         }
         .group{
-            width: 602.84px;
+            width: 100%;
             height: 448.62px;
             top: 125px;
             left: -382.13px;
